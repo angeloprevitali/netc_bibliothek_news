@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<xliff version="1.0">
+	<file source-language="en" datatype="plaintext" original="messages" date="2017-10-31T08:33:46Z" product-name="netc_bibliothek_news">
+		<header/>
+		<body>
+			<trans-unit id="tx_news_domain_model_news.tx_netc_bibliothek_news_datum">
+				<source>Datum</source>
+			</trans-unit>
+			<trans-unit id="tx_news_domain_model_news.tx_netc_bibliothek_news_medienart">
+				<source>Medienart</source>
+			</trans-unit>			
+			<trans-unit id="tx_news_domain_model_news.tx_netc_bibliothek_news_zugangsnummer">
+				<source>Zugangsnummer</source>
+			</trans-unit>
+			<trans-unit id="tx_news_domain_model_news.tx_netc_bibliothek_news_titel">
+				<source>Titel</source>
+			</trans-unit>
+			<trans-unit id="tx_news_domain_model_news.tx_netc_bibliothek_news_untertitel">
+				<source>Untertitel</source>
+			</trans-unit>	
+			<trans-unit id="tx_news_domain_model_news.tx_netc_bibliothek_news_verfasser">
+				<source>Verfasser</source>
+			</trans-unit>
+			<trans-unit id="tx_news_domain_model_news.tx_netc_bibliothek_news_urheber">
+				<source>Urheber</source>
+			</trans-unit>
+			<trans-unit id="tx_news_domain_model_news.tx_netc_bibliothek_news_reihe">
+				<source>Reihe</source>
+			</trans-unit>			
+			<trans-unit id="tx_news_domain_model_news.tx_netc_bibliothek_news_verlag">
+				<source>Verlag</source>
+			</trans-unit>
+			<trans-unit id="tx_news_domain_model_news.tx_netc_bibliothek_news_verlagort">
+				<source>Verlagort</source>
+			</trans-unit>
+			<trans-unit id="tx_news_domain_model_news.tx_netc_bibliothek_news_isbn">
+				<source>ISBN</source>
+			</trans-unit>	
+			<trans-unit id="tx_news_domain_model_news.tx_netc_bibliothek_news_signatur">
+				<source>Signatur</source>
+			</trans-unit>	
+			<trans-unit id="tx_news_domain_model_news.tx_netc_bibliothek_news_schlagwoerter">
+				<source>Schlagwörter</source>
+			</trans-unit>	
+			<trans-unit id="tx_news_domain_model_news.tx_netc_bibliothek_news_alter">
+				<source>Alter</source>
+			</trans-unit>	
+				<trans-unit id="tx_news_domain_model_news.tx_netc_bibliothek_news_reserviert">
+				<source>Reserviert</source>
+			</trans-unit>	
+				<trans-unit id="tx_news_domain_model_news.tx_netc_bibliothek_news_ausleihdatum">
+				<source>Ausleihdatum</source>
+			</trans-unit>	
+				<trans-unit id="tx_news_domain_model_news.tx_netc_bibliothek_news_ausgeliehen">
+				<source>Ausgeliehen</source>
+			</trans-unit>	
+				<trans-unit id="tx_news_domain_model_news.tx_netc_bibliothek_news_antolin">
+				<source>Antolin</source>
+			</trans-unit>	
+				<trans-unit id="tx_news_domain_model_news.tx_netc_bibliothek_news_aufnahmedatum">
+				<source>Aufnahmedatum</source>
+			</trans-unit>	
+				<trans-unit id="tx_news_domain_model_news.tx_netc_bibliothek_news_stoffkreis">
+				<source>Stoffkreis</source>
+			</trans-unit>	
+		</body>
+	</file>
+</xliff>
+
+
