@@ -29,15 +29,6 @@ $tempColumns = array(
 		    'eval' => 'trim,int',
 		)
 	),
-	'tx_netc_bibliothek_news_titel' => array(
-		'exclude' => 1,
-		'label' => 'LLL:EXT:netc_bibliothek_news/Resources/Private/Language/locallang_db.xlf:tx_news_domain_model_news.tx_netc_bibliothek_news_titel',
-		'config' => array(
-			'type' => 'input',
-			'size' => '30',
-			'eval' => 'trim',
-		)
-	),
 	'tx_netc_bibliothek_news_untertitel' => array(
 		'exclude' => 1,
 		'label' => 'LLL:EXT:netc_bibliothek_news/Resources/Private/Language/locallang_db.xlf:tx_news_domain_model_news.tx_netc_bibliothek_news_untertitel',
@@ -187,4 +178,4 @@ $tempColumns = array(
 );
 
 \TYPO3\CMS\Core\Utility\ExtensionManagementUtility::addTCAcolumns('tx_news_domain_model_news', $tempColumns, true);
-\TYPO3\CMS\Core\Utility\ExtensionManagementUtility::addToAllTCAtypes('tx_news_domain_model_news','--div--;Buchdetails,tx_netc_bibliothek_news_datum, tx_netc_bibliothek_news_medienart, tx_netc_bibliothek_news_zugangsnummer, tx_netc_bibliothek_news_titel, tx_netc_bibliothek_news_untertitel, tx_netc_bibliothek_news_verfasser, tx_netc_bibliothek_news_urheber, tx_netc_bibliothek_news_reihe, tx_netc_bibliothek_news_verlag, tx_netc_bibliothek_news_verlagort, tx_netc_bibliothek_news_isbn, tx_netc_bibliothek_news_signatur, tx_netc_bibliothek_news_schlagwoerter, tx_netc_bibliothek_news_alter, 	tx_netc_bibliothek_news_reserviert, tx_netc_bibliothek_news_ausleihdatum, tx_netc_bibliothek_news_ausgeliehen, tx_netc_bibliothek_news_antolin, tx_netc_bibliothek_news_aufnahmedatum, tx_netc_bibliothek_news_stoffkreis');
+\TYPO3\CMS\Core\Utility\ExtensionManagementUtility::addToAllTCAtypes('tx_news_domain_model_news','--div--;Buchdetails,tx_netc_bibliothek_news_datum, tx_netc_bibliothek_news_medienart, tx_netc_bibliothek_news_zugangsnummer, tx_netc_bibliothek_news_untertitel, tx_netc_bibliothek_news_verfasser, tx_netc_bibliothek_news_urheber, tx_netc_bibliothek_news_reihe, tx_netc_bibliothek_news_verlag, tx_netc_bibliothek_news_verlagort, tx_netc_bibliothek_news_isbn, tx_netc_bibliothek_news_signatur, tx_netc_bibliothek_news_schlagwoerter, tx_netc_bibliothek_news_alter, 	tx_netc_bibliothek_news_reserviert, tx_netc_bibliothek_news_ausleihdatum, tx_netc_bibliothek_news_ausgeliehen, tx_netc_bibliothek_news_antolin, tx_netc_bibliothek_news_aufnahmedatum, tx_netc_bibliothek_news_stoffkreis');

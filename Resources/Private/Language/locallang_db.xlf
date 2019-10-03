@@ -12,9 +12,6 @@
 			<trans-unit id="tx_news_domain_model_news.tx_netc_bibliothek_news_zugangsnummer">
 				<source>Zugangsnummer</source>
 			</trans-unit>
-			<trans-unit id="tx_news_domain_model_news.tx_netc_bibliothek_news_titel">
-				<source>Titel</source>
-			</trans-unit>
 			<trans-unit id="tx_news_domain_model_news.tx_netc_bibliothek_news_untertitel">
 				<source>Untertitel</source>
 			</trans-unit>	
@@ -45,22 +42,22 @@
 			<trans-unit id="tx_news_domain_model_news.tx_netc_bibliothek_news_alter">
 				<source>Alter</source>
 			</trans-unit>	
-				<trans-unit id="tx_news_domain_model_news.tx_netc_bibliothek_news_reserviert">
+			<trans-unit id="tx_news_domain_model_news.tx_netc_bibliothek_news_reserviert">
 				<source>Reserviert</source>
 			</trans-unit>	
-				<trans-unit id="tx_news_domain_model_news.tx_netc_bibliothek_news_ausleihdatum">
+			<trans-unit id="tx_news_domain_model_news.tx_netc_bibliothek_news_ausleihdatum">
 				<source>Ausleihdatum</source>
 			</trans-unit>	
-				<trans-unit id="tx_news_domain_model_news.tx_netc_bibliothek_news_ausgeliehen">
+			<trans-unit id="tx_news_domain_model_news.tx_netc_bibliothek_news_ausgeliehen">
 				<source>Ausgeliehen</source>
 			</trans-unit>	
-				<trans-unit id="tx_news_domain_model_news.tx_netc_bibliothek_news_antolin">
+			<trans-unit id="tx_news_domain_model_news.tx_netc_bibliothek_news_antolin">
 				<source>Antolin</source>
 			</trans-unit>	
-				<trans-unit id="tx_news_domain_model_news.tx_netc_bibliothek_news_aufnahmedatum">
+			<trans-unit id="tx_news_domain_model_news.tx_netc_bibliothek_news_aufnahmedatum">
 				<source>Aufnahmedatum</source>
 			</trans-unit>	
-				<trans-unit id="tx_news_domain_model_news.tx_netc_bibliothek_news_stoffkreis">
+			<trans-unit id="tx_news_domain_model_news.tx_netc_bibliothek_news_stoffkreis">
 				<source>Stoffkreis</source>
 			</trans-unit>	
 		</body>

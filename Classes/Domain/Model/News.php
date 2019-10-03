@@ -49,11 +49,6 @@ class News extends \GeorgRinger\News\Domain\Model\News {
 	/**
 	 * @var string
 	 */
-	protected $txNetcBibliothekNewsTitel;
-
-	/**
-	 * @var string
-	 */
 	protected $txNetcBibliothekNewsUntertitel;
 
 	/**
@@ -171,20 +166,6 @@ class News extends \GeorgRinger\News\Domain\Model\News {
 	 */
 	public function gettxNetcBibliothekNewsZugangsnummer(){
 		return $this->txNetcBibliothekNewsZugangsnummer;
-	}	
-
-	/**
-	 * @param string $txNetcBibliothekNewsTitel
-	 */
-	public function settxNetcBibliothekNewsTitel($txNetcBibliothekNewsTitel){
-		$this->txNetcBibliothekNewsTitel = $txNetcBibliothekNewsTitel;
-	}
-
-	/**
-	 * @return string
-	 */
-	public function gettxNetcBibliothekNewsTitel(){
-		return $this->txNetcBibliothekNewsTitel;
 	}	
 
 	/**

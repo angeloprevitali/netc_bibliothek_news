@@ -12,9 +12,6 @@
 			<trans-unit id="tx_news_domain_model_news.tx_netc_bibliothek_news_zugangsnummer">
 				<target>Zugangsnummer</target>
 			</trans-unit>			
-			<trans-unit id="tx_news_domain_model_news.tx_netc_bibliothek_news_titel">
-				<target>Titel</target>
-			</trans-unit>
 			<trans-unit id="tx_news_domain_model_news.tx_netc_bibliothek_news_untertitel">
 				<target>Untertitel</target>
 			</trans-unit>
